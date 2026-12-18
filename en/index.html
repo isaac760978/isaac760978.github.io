@@ -63,7 +63,12 @@
   /* nav */
   header.nav{position:sticky;top:0;z-index:40;background:rgba(6,8,11,.78);backdrop-filter:blur(12px);border-bottom:1px solid var(--line-soft)}
   header.nav .in{max-width:1160px;margin:0 auto;padding:13px 28px;display:flex;align-items:center;justify-content:space-between;gap:18px}
-  .brand{display:flex;align-items:baseline;gap:10px}
+  .brand{display:flex;align-items:center;gap:10px}
+  .brand img.me{width:28px;height:28px;border-radius:50%;object-fit:cover;border:1px solid var(--line);flex:none}
+  .who{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+  .who img{width:56px;height:56px;border-radius:50%;object-fit:cover;border:1px solid var(--line);flex:none}
+  .who b{display:block;font-size:15px;font-weight:600}
+  .who span{font-family:var(--mono);font-size:11.5px;color:var(--muted)}
   .brand b{font-size:16.5px;font-weight:600;letter-spacing:.02em}
   .brand span{font-family:var(--mono);font-size:11.5px;color:var(--muted)}
   header.nav nav{display:flex;gap:26px;font-size:13.5px;color:var(--ink-2)}
@@ -279,7 +284,7 @@
 <body>
 <header class="nav">
   <div class="in">
-    <a class="brand" href="#"><b>Xiaolu Su</b><span>/ Full-stack · AI apps</span></a>
+    <a class="brand" href="#"><img class="me" src="../assets/avatar.jpg" alt=""><b>Xiaolu Su</b><span>/ Full-stack · AI apps</span></a>
     <nav><a href="#cap">Capabilities</a><a href="#work">Work</a><a href="#qr">Mini programs</a><a href="#path">Experience</a><a href="#contact">Contact</a></nav>
     <div class="nav-right"><a class="lang" href="../" hreflang="zh-CN">中文</a><a class="btn primary sm" href="#contact">Let’s talk</a></div>
   </div>
@@ -570,6 +575,7 @@ Xiaolu Su <span class="c">/</span> independent developer <span class="c">/</span
     <div class="bar"><i></i><i></i><i></i><span>xiaolu-su — contact</span></div>
     <div class="in">
       <div>
+        <div class="who"><img src="../assets/avatar.jpg" alt="Xiaolu Su" width="56" height="56"><div><b>Xiaolu Su</b><span>China · UTC+8 · fully remote</span></div></div>
         <div class="eyebrow">Work with me</div>
         <h2>Got something to build?<br>Let’s talk.</h2>
         <p>Available for remote part-time development, technical advisory or technical co-founder work — hourly, per project or on retainer. Happy to sign an NDA or IP agreement.</p>
