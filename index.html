@@ -297,7 +297,7 @@
       <div class="cta">
         <a class="btn primary" href="#contact">聊聊合作</a>
         <a class="btn" href="#work">先看作品</a>
-        <span class="hint">三亚（冬）· 沈阳或北京（夏）· 全程远程</span>
+        <span class="hint">中国 · UTC+8 · 全程远程</span>
       </div>
     </div>
     <div>
@@ -312,7 +312,7 @@
 <span class="g">●</span> 多端    <span class="c">uni-app · 小程序 · iOS · Web</span>
 
 <span class="p">$</span> <span class="v">status</span>
-<span class="g">●</span> online <span class="c">— 三亚（冬）/ 沈阳或北京（夏）</span>
+<span class="g">●</span> online <span class="c">— 中国 · UTC+8 · 全程远程</span>
 <span class="c">// 合作方式：按项目 · 按小时 · 长期顾问</span></pre>
       </div>
       <div class="shots">
@@ -568,18 +568,17 @@
         <h2>有东西要做？<br>聊聊。</h2>
         <p>远程兼职开发、技术顾问、技术合伙人，都可以。按小时 / 按项目 / 长期顾问；可签保密与知识产权协议。</p>
         <div class="cta">
-          <button class="btn primary" id="copyqq">复制 QQ 760978</button>
+          <a class="btn primary" href="mailto:isaac.rpset@gmail.com">发邮件</a>
           <a class="btn" href="assets/su-xiaolu-resume-2026-12.pdf" download>下载简历 PDF</a>
-          <a class="btn" href="mailto:isaac.rpset@gmail.com">发邮件</a>
+          <a class="btn" href="https://x.com/xiaotangsu" target="_blank" rel="noopener">X ↗</a>
         </div>
       </div>
       <dl>
-        <div><dt>QQ</dt><dd>760978</dd></div>
         <div><dt>QQ 邮箱</dt><dd><a href="mailto:760978@qq.com">760978@qq.com</a></dd></div>
         <div><dt>Gmail</dt><dd><a href="mailto:isaac.rpset@gmail.com">isaac.rpset@gmail.com</a></dd></div>
         <div><dt>GitHub</dt><dd><a href="https://github.com/isaac760978" target="_blank" rel="noopener">github.com/isaac760978 ↗</a></dd></div>
         <div><dt>X</dt><dd><a href="https://x.com/xiaotangsu" target="_blank" rel="noopener">x.com/xiaotangsu ↗</a></dd></div>
-        <div><dt>地点</dt><dd>三亚（冬）· 沈阳或北京（夏）</dd></div>
+        <div><dt>地点</dt><dd>中国 · UTC+8 · 全程远程</dd></div>
         <div><dt>状态</dt><dd style="color:var(--lime)">● 随时到岗 · 全程可远程</dd></div>
       </dl>
     </div>
@@ -618,7 +617,7 @@
 
 <footer class="wrap">
   <span>© 2026 苏晓璐 · 全栈 / AI 应用开发</span>
-  <span>// 远程 · 三亚 / 沈阳 / 北京 · <a href="https://x.com/xiaotangsu" target="_blank" rel="noopener" style="color:inherit">X ↗</a></span>
+  <span>// 远程 · 中国（UTC+8）· <a href="https://x.com/xiaotangsu" target="_blank" rel="noopener" style="color:inherit">X ↗</a></span>
 </footer>
 
 <div class="toast" id="toast">已复制</div>
@@ -636,17 +635,11 @@
     r.addEventListener('click',toggle);
     r.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();toggle()}});
   });
-  const toast=document.getElementById('toast');
-  document.getElementById('copyqq').addEventListener('click',()=>{
-    (navigator.clipboard?navigator.clipboard.writeText('760978'):Promise.reject()).catch(()=>{});
-    toast.classList.add('show');setTimeout(()=>toast.classList.remove('show'),1400);
-  });
-
   const mf=document.getElementById('msgform');
   const ms=document.getElementById('msgstatus');
   const mbtn=document.getElementById('msgsend');
   if(mf){
-    const TXT={ok:'已收到，我会尽快回复你。',err:'发送失败，请直接发邮件 isaac.rpset@gmail.com 或复制 QQ 760978。',sending:'发送中…',btn:'发送留言'};
+    const TXT={ok:'已收到，我会尽快回复你。',err:'发送失败，请直接发邮件 isaac.rpset@gmail.com。',sending:'发送中…',btn:'发送留言'};
     mf.addEventListener('submit',async e=>{
       e.preventDefault();
       if(mbtn.disabled) return;
